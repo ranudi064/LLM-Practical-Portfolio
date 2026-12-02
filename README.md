@@ -18,7 +18,7 @@
 
 ---
 
-## 📖 About
+## About
 
 This repository contains my coursework for **PUSL3205 – Large Language Models and Generative AI** (BSc (Hons) Data Science, University of Plymouth). The labs follow a deliberate progression: starting with a traditional machine-learning NLP baseline, using an LLM as a product-development partner to tackle an everyday student problem, then building a transformer from scratch, adapting a pre-trained LLM with parameter-efficient fine-tuning, grounding it with retrieval (RAG), and finally turning it into an **agent** that can use tools, remember context, and run inside automated workflows.
 
@@ -26,7 +26,7 @@ This repository contains my coursework for **PUSL3205 – Large Language Models 
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Lab Overview](#-lab-overview)
 - [Lab 01 – Sentiment Analysis with Traditional ML](#lab-01--sentiment-analysis-using-traditional-machine-learning)
