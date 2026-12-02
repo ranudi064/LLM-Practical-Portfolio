@@ -45,5 +45,3 @@ We did not simply accept every AI-generated suggestion. We reviewed each one, di
 - The LLM was most useful for brainstorming, structuring features and spotting risks.
 - Human judgement is still needed to check suggestions, especially for food safety.
 
-## 5. Other points
-- [Add any extra points your group really discussed, or delete this section]
