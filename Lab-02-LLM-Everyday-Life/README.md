@@ -38,21 +38,6 @@ FoodLoop is a proposed mobile app that helps university students manage the food
 
 We reviewed every suggestion as a group and made the final decisions ourselves.
 
-## Screenshots
-
-Screenshots are stored in the `screenshots` folder.
-
-### ChatGPT conversation
-![Problem identification](screenshots/01-chatgpt-problem-identification.png)
-![Brainstorming](screenshots/02-chatgpt-brainstorming.png)
-![Feature refinement](screenshots/03-chatgpt-feature-refinement.png)
-
-### FoodLoop prototype screens
-![My Pantry](screenshots/04-my-pantry.png)
-![Expiry Alerts](screenshots/05-expiry-alerts.png)
-![AI Recipe Assistant](screenshots/06-ai-recipe-assistant.png)
-![Food Sharing](screenshots/07-food-sharing.png)
-
 ## Limitations we identified
 
 - Users must keep their food inventory updated.
