@@ -43,7 +43,7 @@ This repository contains my coursework for **PUSL3205 – Large Language Models 
 
 ---
 
-## 🗂 Lab Overview
+##  Lab Overview
 
 | Lab | Topic | Core Concepts | Main Tools |
 |:---:|-------|---------------|------------|
