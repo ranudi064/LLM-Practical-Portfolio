@@ -39,7 +39,7 @@ This repository contains my coursework for **PUSL3205 – Large Language Models 
 - [Getting Started](#-getting-started)
 - [Repository Structure](#-repository-structure)
 - [Key Takeaways](#-key-takeaways)
-- [Author](#-author)
+
 
 ---
 
