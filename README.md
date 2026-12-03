@@ -245,7 +245,7 @@ Design a system that:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Category | Tools |
 |----------|-------|
