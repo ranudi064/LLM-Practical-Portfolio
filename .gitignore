@@ -1,0 +1,23 @@
+# Secrets and credentials
+.env
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+rag_env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector database and model files
+chroma_db/
+*.safetensors
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
