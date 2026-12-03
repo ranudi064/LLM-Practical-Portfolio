@@ -8,7 +8,7 @@ A small sentiment classifier that decides whether a single review sentence (prod
 
 ## Dataset
 
-[Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences) (UCI Machine Learning Repository).
+[Sentiment Labelled Sentences](https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences)(UCI Machine Learning Repository).
 
 | Source | Sentences |
 |--------|----------:|
