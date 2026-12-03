@@ -6,6 +6,8 @@
 
 **Portfolio:** LLM Practical Portfolio (Labs 01 to 06)
 
+https://github.com/ranudi064/LLM-Practical-Portfolio.git
+
 ---
 
 ## 1. Introduction
